@@ -124,7 +124,7 @@ include '../templates/header.php';
                     <a href="<?= baseUrl('admin/issues.php') ?>" class="list-group-item list-group-item-action">
                         <i class="fas fa-calendar text-success"></i> Kelola Issues
                     </a>
-                    <a href="<?= baseUrl('admin/settings.php') ?>" class="list-group-item list-group-item-action">
+                    <a href="<?= baseUrl('admin/setting.php') ?>" class="list-group-item list-group-item-action">
                         <i class="fas fa-cog text-warning"></i> Pengaturan
                     </a>
                 </div>
