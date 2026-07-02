@@ -1,0 +1,9 @@
+# =============================================
+# ERROR LOG - OJS System
+# Created: 2026-07-03
+# =============================================
+# Log ini akan mencatat semua error yang terjadi
+# pada sistem OJS.
+# =============================================
+
+[2026-07-03 10:00:00] [INFO] [System] Error log initialized
